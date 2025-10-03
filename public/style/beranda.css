@@ -1,0 +1,108 @@
+/* public/style/beranda.css */
+.beranda-container {
+  font-family: "Arial", sans-serif;
+  background: #f8f8f8;
+  color: #222;
+}
+
+.beranda-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 20px 50px;
+  border-bottom: 1px solid #ccc;
+}
+
+.beranda-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.beranda-header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.beranda-main {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  padding: 30px 50px;
+}
+
+.beranda-sidebar {
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.beranda-sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.beranda-sidebar ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.beranda-sidebar.kiri li span {
+  font-weight: bold;
+  color: crimson;
+  display: block;
+}
+
+.beranda-sidebar.kanan li {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.beranda-konten {
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+.berita-utama {
+  position: relative;
+}
+
+.berita-utama .judul-utama {
+  position: absolute;
+  bottom: 10px;
+  left: 15px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  font-size: 18px;
+}
+
+.judul-featured {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.grid-featured {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background: #f5f5f5;
+  padding: 10px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
